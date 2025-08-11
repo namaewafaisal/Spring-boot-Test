@@ -8,11 +8,11 @@
 		<version>3.5.3</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.vdart</groupId>
-	<artifactId>vdartcourses</artifactId>
+	<groupId>com.demospring</groupId>
+	<artifactId>myspringboottest</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>vdartcourses</name>
-	<description>Vdart courses web app for Employees</description>
+	<name>spring-boot-mytest</name>
+	<description>Spring Boot MyTest Application</description>
 	<url/>
 	<licenses>
 		<license/>
